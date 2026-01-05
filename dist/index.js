@@ -7472,6 +7472,180 @@ class Client$13 extends Client$14 {
                         });
                     }),
                 },
+                /**
+                 * workspace
+                 */
+                workspace: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=apaas&resource=workspace&apiName=sql_commands&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=sql_commands&project=apaas&resource=workspace&version=v1 document }
+                     *
+                     * 执行 SQL
+                     */
+                    sqlCommands: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/apaas/v1/workspaces/:workspace_id/sql_commands`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * workspace.table
+                 */
+                workspaceTable: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=apaas&resource=workspace.table&apiName=records_batch_update&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=records_batch_update&project=apaas&resource=workspace.table&version=v1 document }
+                     *
+                     * 批量更新数据表中的记录
+                     */
+                    recordsBatchUpdate: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/apaas/v1/workspaces/:workspace_id/tables/:table_name/records_batch_update`, path),
+                            method: "PATCH",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=apaas&resource=workspace.table&apiName=records_delete&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=records_delete&project=apaas&resource=workspace.table&version=v1 document }
+                     *
+                     * 删除数据表中的记录
+                     */
+                    recordsDelete: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/apaas/v1/workspaces/:workspace_id/tables/:table_name/records`, path),
+                            method: "DELETE",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=apaas&resource=workspace.table&apiName=records_get&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=records_get&project=apaas&resource=workspace.table&version=v1 document }
+                     *
+                     * 查询数据表数据记录
+                     */
+                    recordsGet: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/apaas/v1/workspaces/:workspace_id/tables/:table_name/records`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=apaas&resource=workspace.table&apiName=records_patch&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=records_patch&project=apaas&resource=workspace.table&version=v1 document }
+                     *
+                     * 按条件更新数据表中的记录
+                     */
+                    recordsPatch: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/apaas/v1/workspaces/:workspace_id/tables/:table_name/records`, path),
+                            method: "PATCH",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=apaas&resource=workspace.table&apiName=records_post&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=records_post&project=apaas&resource=workspace.table&version=v1 document }
+                     *
+                     * 向数据表中添加或更新记录
+                     */
+                    recordsPost: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/apaas/v1/workspaces/:workspace_id/tables/:table_name/records`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * workspace.view
+                 */
+                workspaceView: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=apaas&resource=workspace.view&apiName=views_get&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=views_get&project=apaas&resource=workspace.view&version=v1 document }
+                     */
+                    viewsGet: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/apaas/v1/workspaces/:workspace_id/views/:view_name/records`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
             },
         };
     }
@@ -7908,7 +8082,7 @@ class Client$12 extends Client$13 {
                 }),
             },
             /**
-             * 应用
+             * 应用管理
              */
             application: {
                 /**
@@ -8762,7 +8936,7 @@ class Client$12 extends Client$13 {
                     }),
                 },
                 /**
-                 * 应用
+                 * 应用管理
                  */
                 application: {
                     /**
@@ -9501,7 +9675,7 @@ class Client$11 extends Client$12 {
                 }),
             },
             /**
-             * 审批查询
+             * 原生审批实例
              */
             instance: {
                 /**
@@ -9614,81 +9788,6 @@ class Client$11 extends Client$12 {
                     return this.httpInstance
                         .request({
                         url: fillApiPath(`${this.domain}/open-apis/approval/v4/instances/:instance_id`, path),
-                        method: "GET",
-                        data,
-                        params,
-                        headers,
-                        paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
-                    })
-                        .catch((e) => {
-                        this.logger.error(formatErrors(e));
-                        throw e;
-                    });
-                }),
-                listWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
-                    const { headers, params, data, path } = yield this.formatPayload(payload, options);
-                    const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
-                        const res = yield this.httpInstance
-                            .request({
-                            url: fillApiPath(`${this.domain}/open-apis/approval/v4/instances`, path),
-                            method: "GET",
-                            headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
-                            params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
-                            data,
-                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
-                        })
-                            .catch((e) => {
-                            this.logger.error(formatErrors(e));
-                        });
-                        return res;
-                    });
-                    const Iterable = {
-                        [Symbol.asyncIterator]() {
-                            return __asyncGenerator(this, arguments, function* _a() {
-                                let hasMore = true;
-                                let pageToken;
-                                while (hasMore) {
-                                    try {
-                                        const res = yield __await(sendRequest({
-                                            headers,
-                                            params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
-                                            data,
-                                        }));
-                                        const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
-                                        // @ts-ignore
-                                        has_more, 
-                                        // @ts-ignore
-                                        page_token, 
-                                        // @ts-ignore
-                                        next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
-                                        yield yield __await(rest);
-                                        hasMore = Boolean(has_more);
-                                        pageToken = page_token || next_page_token;
-                                    }
-                                    catch (e) {
-                                        yield yield __await(null);
-                                        break;
-                                    }
-                                }
-                            });
-                        },
-                    };
-                    return Iterable;
-                }),
-                /**
-                 * {@link https://open.feishu.cn/api-explorer?project=approval&resource=instance&apiName=list&version=v4 click to debug }
-                 *
-                 * {@link https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/reference/approval-v4/instance/list document }
-                 *
-                 * 批量获取审批实例ID
-                 *
-                 * 根据 approval_code 批量获取审批实例的 instance_code，用于拉取租户下某个审批定义的全部审批实例。默认以审批创建时间先后顺序排列
-                 */
-                list: (payload, options) => __awaiter(this, void 0, void 0, function* () {
-                    const { headers, params, data, path } = yield this.formatPayload(payload, options);
-                    return this.httpInstance
-                        .request({
-                        url: fillApiPath(`${this.domain}/open-apis/approval/v4/instances`, path),
                         method: "GET",
                         data,
                         params,
@@ -10506,7 +10605,7 @@ class Client$11 extends Client$12 {
                     }),
                 },
                 /**
-                 * 审批查询
+                 * 原生审批实例
                  */
                 instance: {
                     /**
@@ -10619,83 +10718,6 @@ class Client$11 extends Client$12 {
                         return this.httpInstance
                             .request({
                             url: fillApiPath(`${this.domain}/open-apis/approval/v4/instances/:instance_id`, path),
-                            method: "GET",
-                            data,
-                            params,
-                            headers,
-                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
-                        })
-                            .catch((e) => {
-                            this.logger.error(formatErrors(e));
-                            throw e;
-                        });
-                    }),
-                    listWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
-                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
-                        const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
-                            const res = yield this.httpInstance
-                                .request({
-                                url: fillApiPath(`${this.domain}/open-apis/approval/v4/instances`, path),
-                                method: "GET",
-                                headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
-                                params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
-                                data,
-                                paramsSerializer: (params) => qs.stringify(params, {
-                                    arrayFormat: "repeat",
-                                }),
-                            })
-                                .catch((e) => {
-                                this.logger.error(formatErrors(e));
-                            });
-                            return res;
-                        });
-                        const Iterable = {
-                            [Symbol.asyncIterator]() {
-                                return __asyncGenerator(this, arguments, function* _a() {
-                                    let hasMore = true;
-                                    let pageToken;
-                                    while (hasMore) {
-                                        try {
-                                            const res = yield __await(sendRequest({
-                                                headers,
-                                                params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
-                                                data,
-                                            }));
-                                            const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
-                                            // @ts-ignore
-                                            has_more, 
-                                            // @ts-ignore
-                                            page_token, 
-                                            // @ts-ignore
-                                            next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
-                                            yield yield __await(rest);
-                                            hasMore = Boolean(has_more);
-                                            pageToken = page_token || next_page_token;
-                                        }
-                                        catch (e) {
-                                            yield yield __await(null);
-                                            break;
-                                        }
-                                    }
-                                });
-                            },
-                        };
-                        return Iterable;
-                    }),
-                    /**
-                     * {@link https://open.feishu.cn/api-explorer?project=approval&resource=instance&apiName=list&version=v4 click to debug }
-                     *
-                     * {@link https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/reference/approval-v4/instance/list document }
-                     *
-                     * 批量获取审批实例ID
-                     *
-                     * 根据 approval_code 批量获取审批实例的 instance_code，用于拉取租户下某个审批定义的全部审批实例。默认以审批创建时间先后顺序排列
-                     */
-                    list: (payload, options) => __awaiter(this, void 0, void 0, function* () {
-                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
-                        return this.httpInstance
-                            .request({
-                            url: fillApiPath(`${this.domain}/open-apis/approval/v4/instances`, path),
                             method: "GET",
                             data,
                             params,
@@ -19205,11 +19227,103 @@ class Client$U extends Client$V {
                             headers: res.headers,
                         };
                     }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=board&resource=whiteboard&apiName=theme&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=theme&project=board&resource=whiteboard&version=v1 document }
+                     *
+                     * 获取画板的主题
+                     */
+                    theme: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/board/v1/whiteboards/:whiteboard_id/theme`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=board&resource=whiteboard&apiName=update_theme&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=update_theme&project=board&resource=whiteboard&version=v1 document }
+                     *
+                     * 更新画板主题
+                     */
+                    updateTheme: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/board/v1/whiteboards/:whiteboard_id/update_theme`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
                 },
                 /**
                  * whiteboard.node
                  */
                 whiteboardNode: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=board&resource=whiteboard.node&apiName=create&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=create&project=board&resource=whiteboard.node&version=v1 document }
+                     *
+                     * 在画板中创建节点
+                     */
+                    create: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/board/v1/whiteboards/:whiteboard_id/nodes`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=board&resource=whiteboard.node&apiName=create_plantuml&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=create_plantuml&project=board&resource=whiteboard.node&version=v1 document }
+                     *
+                     * 创建 plant uml 图形
+                     */
+                    createPlantuml: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/board/v1/whiteboards/:whiteboard_id/nodes/plantuml`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
                     /**
                      * {@link https://open.feishu.cn/api-explorer?project=board&resource=whiteboard.node&apiName=list&version=v1 click to debug }
                      *
@@ -19548,6 +19662,27 @@ class Client$T extends Client$U {
                     });
                 }),
                 /**
+                 * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=calendar&apiName=mget&version=v4 click to debug }
+                 *
+                 * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=mget&project=calendar&resource=calendar&version=v4 document }
+                 */
+                mget: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                    const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                    return this.httpInstance
+                        .request({
+                        url: fillApiPath(`${this.domain}/open-apis/calendar/v4/calendars/mget`, path),
+                        method: "POST",
+                        data,
+                        params,
+                        headers,
+                        paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                    })
+                        .catch((e) => {
+                        this.logger.error(formatErrors(e));
+                        throw e;
+                    });
+                }),
+                /**
                  * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=calendar&apiName=patch&version=v4 click to debug }
                  *
                  * {@link https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/reference/calendar-v4/calendar/patch document }
@@ -19588,6 +19723,27 @@ class Client$T extends Client$U {
                     return this.httpInstance
                         .request({
                         url: fillApiPath(`${this.domain}/open-apis/calendar/v4/calendars/primary`, path),
+                        method: "POST",
+                        data,
+                        params,
+                        headers,
+                        paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                    })
+                        .catch((e) => {
+                        this.logger.error(formatErrors(e));
+                        throw e;
+                    });
+                }),
+                /**
+                 * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=calendar&apiName=primarys&version=v4 click to debug }
+                 *
+                 * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=primarys&project=calendar&resource=calendar&version=v4 document }
+                 */
+                primarys: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                    const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                    return this.httpInstance
+                        .request({
+                        url: fillApiPath(`${this.domain}/open-apis/calendar/v4/calendars/primarys`, path),
                         method: "POST",
                         data,
                         params,
@@ -20495,6 +20651,27 @@ class Client$T extends Client$U {
              */
             freebusy: {
                 /**
+                 * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=freebusy&apiName=batch&version=v4 click to debug }
+                 *
+                 * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=batch&project=calendar&resource=freebusy&version=v4 document }
+                 */
+                batch: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                    const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                    return this.httpInstance
+                        .request({
+                        url: fillApiPath(`${this.domain}/open-apis/calendar/v4/freebusy/batch`, path),
+                        method: "POST",
+                        data,
+                        params,
+                        headers,
+                        paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                    })
+                        .catch((e) => {
+                        this.logger.error(formatErrors(e));
+                        throw e;
+                    });
+                }),
+                /**
                  * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=freebusy&apiName=list&version=v4 click to debug }
                  *
                  * {@link https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/reference/calendar-v4/freebusy/list document }
@@ -20909,6 +21086,27 @@ class Client$T extends Client$U {
                         });
                     }),
                     /**
+                     * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=calendar&apiName=mget&version=v4 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=mget&project=calendar&resource=calendar&version=v4 document }
+                     */
+                    mget: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/calendar/v4/calendars/mget`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
                      * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=calendar&apiName=patch&version=v4 click to debug }
                      *
                      * {@link https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/reference/calendar-v4/calendar/patch document }
@@ -20949,6 +21147,27 @@ class Client$T extends Client$U {
                         return this.httpInstance
                             .request({
                             url: fillApiPath(`${this.domain}/open-apis/calendar/v4/calendars/primary`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=calendar&apiName=primarys&version=v4 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=primarys&project=calendar&resource=calendar&version=v4 document }
+                     */
+                    primarys: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/calendar/v4/calendars/primarys`, path),
                             method: "POST",
                             data,
                             params,
@@ -21864,6 +22083,27 @@ class Client$T extends Client$U {
                  */
                 freebusy: {
                     /**
+                     * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=freebusy&apiName=batch&version=v4 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=batch&project=calendar&resource=freebusy&version=v4 document }
+                     */
+                    batch: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/calendar/v4/freebusy/batch`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
                      * {@link https://open.feishu.cn/api-explorer?project=calendar&resource=freebusy&apiName=list&version=v4 click to debug }
                      *
                      * {@link https://open.feishu.cn/document/uAjLw4CM/ukTMukTMukTM/reference/calendar-v4/freebusy/list document }
@@ -22257,6 +22497,27 @@ class Client$Q extends Client$R {
                  * archive
                  */
                 archive: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=archive&apiName=create&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=create&project=compensation&resource=archive&version=v1 document }
+                     */
+                    create: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/archives`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
                     /**
                      * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=archive&apiName=query&version=v1 click to debug }
                      *
@@ -22872,6 +23133,342 @@ class Client$Q extends Client$R {
                             .request({
                             url: fillApiPath(`${this.domain}/open-apis/compensation/v1/plans`, path),
                             method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * recurring_payment
+                 */
+                recurringPayment: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=recurring_payment&apiName=batch_create&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=batch_create&project=compensation&resource=recurring_payment&version=v1 document }
+                     *
+                     * 创建经常性支付记录
+                     */
+                    batchCreate: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/recurring_payment/batch_create`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=recurring_payment&apiName=batch_remove&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=batch_remove&project=compensation&resource=recurring_payment&version=v1 document }
+                     *
+                     * 删除经常性支付记录
+                     */
+                    batchRemove: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/recurring_payment/batch_remove`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=recurring_payment&apiName=batch_update&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=batch_update&project=compensation&resource=recurring_payment&version=v1 document }
+                     *
+                     * 更新经常性支付记录
+                     */
+                    batchUpdate: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/recurring_payment/batch_update`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    queryWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
+                            const res = yield this.httpInstance
+                                .request({
+                                url: fillApiPath(`${this.domain}/open-apis/compensation/v1/recurring_payment/query`, path),
+                                method: "POST",
+                                headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
+                                params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
+                                data,
+                                paramsSerializer: (params) => qs.stringify(params, {
+                                    arrayFormat: "repeat",
+                                }),
+                            })
+                                .catch((e) => {
+                                this.logger.error(formatErrors(e));
+                            });
+                            return res;
+                        });
+                        const Iterable = {
+                            [Symbol.asyncIterator]() {
+                                return __asyncGenerator(this, arguments, function* _a() {
+                                    let hasMore = true;
+                                    let pageToken;
+                                    while (hasMore) {
+                                        try {
+                                            const res = yield __await(sendRequest({
+                                                headers,
+                                                params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
+                                                data,
+                                            }));
+                                            const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
+                                            // @ts-ignore
+                                            has_more, 
+                                            // @ts-ignore
+                                            page_token, 
+                                            // @ts-ignore
+                                            next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
+                                            yield yield __await(rest);
+                                            hasMore = Boolean(has_more);
+                                            pageToken = page_token || next_page_token;
+                                        }
+                                        catch (e) {
+                                            yield yield __await(null);
+                                            break;
+                                        }
+                                    }
+                                });
+                            },
+                        };
+                        return Iterable;
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=recurring_payment&apiName=query&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=query&project=compensation&resource=recurring_payment&version=v1 document }
+                     *
+                     * 查询经常性支付记录
+                     */
+                    query: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/recurring_payment/query`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * social_archive
+                 */
+                socialArchive: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=social_archive&apiName=query&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=query&project=compensation&resource=social_archive&version=v1 document }
+                     *
+                     * 通过员工ID和生效时间查询参保档案
+                     */
+                    query: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/social_archive/query`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * social_archive_adjust_record
+                 */
+                socialArchiveAdjustRecord: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=social_archive_adjust_record&apiName=query&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=query&project=compensation&resource=social_archive_adjust_record&version=v1 document }
+                     *
+                     * 根据员工ID查询待增员、待减员记录
+                     */
+                    query: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/social_archive_adjust_record/query`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * social_insurance
+                 */
+                socialInsurance: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=social_insurance&apiName=list&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=list&project=compensation&resource=social_insurance&version=v1 document }
+                     *
+                     * 获取险种列表
+                     */
+                    list: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/social_insurances`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * social_plan
+                 */
+                socialPlan: {
+                    listWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
+                            const res = yield this.httpInstance
+                                .request({
+                                url: fillApiPath(`${this.domain}/open-apis/compensation/v1/social_plans`, path),
+                                method: "GET",
+                                headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
+                                params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
+                                data,
+                                paramsSerializer: (params) => qs.stringify(params, {
+                                    arrayFormat: "repeat",
+                                }),
+                            })
+                                .catch((e) => {
+                                this.logger.error(formatErrors(e));
+                            });
+                            return res;
+                        });
+                        const Iterable = {
+                            [Symbol.asyncIterator]() {
+                                return __asyncGenerator(this, arguments, function* _a() {
+                                    let hasMore = true;
+                                    let pageToken;
+                                    while (hasMore) {
+                                        try {
+                                            const res = yield __await(sendRequest({
+                                                headers,
+                                                params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
+                                                data,
+                                            }));
+                                            const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
+                                            // @ts-ignore
+                                            has_more, 
+                                            // @ts-ignore
+                                            page_token, 
+                                            // @ts-ignore
+                                            next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
+                                            yield yield __await(rest);
+                                            hasMore = Boolean(has_more);
+                                            pageToken = page_token || next_page_token;
+                                        }
+                                        catch (e) {
+                                            yield yield __await(null);
+                                            break;
+                                        }
+                                    }
+                                });
+                            },
+                        };
+                        return Iterable;
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=social_plan&apiName=list&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=list&project=compensation&resource=social_plan&version=v1 document }
+                     *
+                     * 分页获取参保方案列表
+                     */
+                    list: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/social_plans`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=compensation&resource=social_plan&apiName=query&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=query&project=compensation&resource=social_plan&version=v1 document }
+                     *
+                     * 批量查询参保方案
+                     */
+                    query: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/compensation/v1/social_plans/query`, path),
+                            method: "POST",
                             data,
                             params,
                             headers,
@@ -33674,6 +34271,29 @@ class Client$M extends Client$N {
                             throw e;
                         });
                     }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=approval_groups&apiName=open_query_position_change_list_by_ids&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=open_query_position_change_list_by_ids&project=corehr&resource=approval_groups&version=v2 document }
+                     *
+                     * 获取岗位调整信息详情
+                     */
+                    openQueryPositionChangeListByIds: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/approval_groups/open_query_position_change_list_by_ids`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
                 },
                 /**
                  * approver
@@ -35862,6 +36482,34 @@ class Client$M extends Client$N {
                     }),
                 },
                 /**
+                 * draft
+                 */
+                draft: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=draft&apiName=get&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=get&project=corehr&resource=draft&version=v2 document }
+                     *
+                     * 根据组织架构调整 ID 查询调整流程信息
+                     */
+                    get: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/drafts/:draft_id`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
                  * employee
                  */
                 employee: {
@@ -37530,6 +38178,96 @@ class Client$M extends Client$N {
                  */
                 position: {
                     /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=position&apiName=active&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=active&project=corehr&resource=position&version=v2 document }
+                     *
+                     * 启/停用岗位
+                     */
+                    active: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/positions/active`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=position&apiName=create&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=create&project=corehr&resource=position&version=v2 document }
+                     */
+                    create: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/positions`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=position&apiName=del_position&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=del_position&project=corehr&resource=position&version=v2 document }
+                     *
+                     * 删除岗位
+                     */
+                    delPosition: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/positions/del_position`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=position&apiName=patch&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=patch&project=corehr&resource=position&version=v2 document }
+                     *
+                     * 更新岗位
+                     */
+                    patch: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/positions/:position_id`, path),
+                            method: "PATCH",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
                      * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=position&apiName=query&version=v2 click to debug }
                      *
                      * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=query&project=corehr&resource=position&version=v2 document }
@@ -37542,6 +38280,79 @@ class Client$M extends Client$N {
                             .request({
                             url: fillApiPath(`${this.domain}/open-apis/corehr/v2/positions/query`, path),
                             method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    queryRecentChangeWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
+                            const res = yield this.httpInstance
+                                .request({
+                                url: fillApiPath(`${this.domain}/open-apis/corehr/v2/positions/query_recent_change`, path),
+                                method: "GET",
+                                headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
+                                params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
+                                data,
+                                paramsSerializer: (params) => qs.stringify(params, {
+                                    arrayFormat: "repeat",
+                                }),
+                            })
+                                .catch((e) => {
+                                this.logger.error(formatErrors(e));
+                            });
+                            return res;
+                        });
+                        const Iterable = {
+                            [Symbol.asyncIterator]() {
+                                return __asyncGenerator(this, arguments, function* _a() {
+                                    let hasMore = true;
+                                    let pageToken;
+                                    while (hasMore) {
+                                        try {
+                                            const res = yield __await(sendRequest({
+                                                headers,
+                                                params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
+                                                data,
+                                            }));
+                                            const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
+                                            // @ts-ignore
+                                            has_more, 
+                                            // @ts-ignore
+                                            page_token, 
+                                            // @ts-ignore
+                                            next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
+                                            yield yield __await(rest);
+                                            hasMore = Boolean(has_more);
+                                            pageToken = page_token || next_page_token;
+                                        }
+                                        catch (e) {
+                                            yield yield __await(null);
+                                            break;
+                                        }
+                                    }
+                                });
+                            },
+                        };
+                        return Iterable;
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=position&apiName=query_recent_change&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=query_recent_change&project=corehr&resource=position&version=v2 document }
+                     */
+                    queryRecentChange: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/positions/query_recent_change`, path),
+                            method: "GET",
                             data,
                             params,
                             headers,
@@ -37811,6 +38622,29 @@ class Client$M extends Client$N {
                         return this.httpInstance
                             .request({
                             url: fillApiPath(`${this.domain}/open-apis/corehr/v2/pre_hires/search`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=pre_hire&apiName=transform_onboarding_task&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=transform_onboarding_task&project=corehr&resource=pre_hire&version=v2 document }
+                     *
+                     * 入职常规任务的流转，支持手动开启任务，提交任务以及审批任务
+                     */
+                    transformOnboardingTask: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/pre_hires/transform_onboarding_task`, path),
                             method: "POST",
                             data,
                             params,
@@ -38129,19 +38963,19 @@ class Client$M extends Client$N {
                     }),
                 },
                 /**
-                 * process.form_variable_data
+                 * process
                  */
-                processFormVariableData: {
+                process: {
                     /**
-                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=process.form_variable_data&apiName=get&version=v2 click to debug }
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=process&apiName=flow_variable_data&version=v2 click to debug }
                      *
-                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=get&project=corehr&resource=process.form_variable_data&version=v2 document }
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=flow_variable_data&project=corehr&resource=process&version=v2 document }
                      */
-                    get: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                    flowVariableData: (payload, options) => __awaiter(this, void 0, void 0, function* () {
                         const { headers, params, data, path } = yield this.formatPayload(payload, options);
                         return this.httpInstance
                             .request({
-                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/processes/:process_id/form_variable_data`, path),
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/processes/:process_id/flow_variable_data`, path),
                             method: "GET",
                             data,
                             params,
@@ -38153,11 +38987,6 @@ class Client$M extends Client$N {
                             throw e;
                         });
                     }),
-                },
-                /**
-                 * process
-                 */
-                process: {
                     /**
                      * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=process&apiName=get&version=v2 click to debug }
                      *
@@ -38241,6 +39070,32 @@ class Client$M extends Client$N {
                         return this.httpInstance
                             .request({
                             url: fillApiPath(`${this.domain}/open-apis/corehr/v2/processes`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * process.form_variable_data
+                 */
+                processFormVariableData: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=process.form_variable_data&apiName=get&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=get&project=corehr&resource=process.form_variable_data&version=v2 document }
+                     */
+                    get: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/processes/:process_id/form_variable_data`, path),
                             method: "GET",
                             data,
                             params,
@@ -38371,6 +39226,379 @@ class Client$M extends Client$N {
                             .request({
                             url: fillApiPath(`${this.domain}/open-apis/corehr/v2/report_detail_row/batchSave`, path),
                             method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * signature_file
+                 */
+                signatureFile: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=signature_file&apiName=download&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=download&project=corehr&resource=signature_file&version=v2 document }
+                     */
+                    download: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        const res = yield this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_files/:signature_file_id/download`, path),
+                            method: "POST",
+                            headers,
+                            data,
+                            params,
+                            responseType: "stream",
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                            $return_headers: true,
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                        const checkIsReadable = () => {
+                            const consumedError = "The stream has already been consumed";
+                            if (!res.data.readable) {
+                                this.logger.error(consumedError);
+                                throw new Error(consumedError);
+                            }
+                        };
+                        return {
+                            writeFile: (filePath) => __awaiter(this, void 0, void 0, function* () {
+                                checkIsReadable();
+                                return new Promise((resolve, reject) => {
+                                    const writableStream = fs__default["default"].createWriteStream(filePath);
+                                    writableStream.on("finish", () => {
+                                        resolve(filePath);
+                                    });
+                                    writableStream.on("error", (e) => {
+                                        reject(e);
+                                    });
+                                    res.data.pipe(writableStream);
+                                });
+                            }),
+                            getReadableStream: () => {
+                                checkIsReadable();
+                                return res.data;
+                            },
+                            headers: res.headers,
+                        };
+                    }),
+                    listWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
+                            const res = yield this.httpInstance
+                                .request({
+                                url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_files`, path),
+                                method: "GET",
+                                headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
+                                params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
+                                data,
+                                paramsSerializer: (params) => qs.stringify(params, {
+                                    arrayFormat: "repeat",
+                                }),
+                            })
+                                .catch((e) => {
+                                this.logger.error(formatErrors(e));
+                            });
+                            return res;
+                        });
+                        const Iterable = {
+                            [Symbol.asyncIterator]() {
+                                return __asyncGenerator(this, arguments, function* _a() {
+                                    let hasMore = true;
+                                    let pageToken;
+                                    while (hasMore) {
+                                        try {
+                                            const res = yield __await(sendRequest({
+                                                headers,
+                                                params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
+                                                data,
+                                            }));
+                                            const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
+                                            // @ts-ignore
+                                            has_more, 
+                                            // @ts-ignore
+                                            page_token, 
+                                            // @ts-ignore
+                                            next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
+                                            yield yield __await(rest);
+                                            hasMore = Boolean(has_more);
+                                            pageToken = page_token || next_page_token;
+                                        }
+                                        catch (e) {
+                                            yield yield __await(null);
+                                            break;
+                                        }
+                                    }
+                                });
+                            },
+                        };
+                        return Iterable;
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=signature_file&apiName=list&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=list&project=corehr&resource=signature_file&version=v2 document }
+                     */
+                    list: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_files`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=signature_file&apiName=list_by_biz_id&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=list_by_biz_id&project=corehr&resource=signature_file&version=v2 document }
+                     */
+                    listByBizId: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_files/list_by_biz_id`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    queryWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
+                            const res = yield this.httpInstance
+                                .request({
+                                url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_files/query`, path),
+                                method: "POST",
+                                headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
+                                params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
+                                data,
+                                paramsSerializer: (params) => qs.stringify(params, {
+                                    arrayFormat: "repeat",
+                                }),
+                            })
+                                .catch((e) => {
+                                this.logger.error(formatErrors(e));
+                            });
+                            return res;
+                        });
+                        const Iterable = {
+                            [Symbol.asyncIterator]() {
+                                return __asyncGenerator(this, arguments, function* _a() {
+                                    let hasMore = true;
+                                    let pageToken;
+                                    while (hasMore) {
+                                        try {
+                                            const res = yield __await(sendRequest({
+                                                headers,
+                                                params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
+                                                data,
+                                            }));
+                                            const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
+                                            // @ts-ignore
+                                            has_more, 
+                                            // @ts-ignore
+                                            page_token, 
+                                            // @ts-ignore
+                                            next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
+                                            yield yield __await(rest);
+                                            hasMore = Boolean(has_more);
+                                            pageToken = page_token || next_page_token;
+                                        }
+                                        catch (e) {
+                                            yield yield __await(null);
+                                            break;
+                                        }
+                                    }
+                                });
+                            },
+                        };
+                        return Iterable;
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=signature_file&apiName=query&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=query&project=corehr&resource=signature_file&version=v2 document }
+                     */
+                    query: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_files/query`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=signature_file&apiName=terminate&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=terminate&project=corehr&resource=signature_file&version=v2 document }
+                     */
+                    terminate: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_files/terminate`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * signature_node
+                 */
+                signatureNode: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=signature_node&apiName=list_by_file_id&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=list_by_file_id&project=corehr&resource=signature_node&version=v2 document }
+                     */
+                    listByFileId: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_nodes/list_by_file_id`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * signature_template
+                 */
+                signatureTemplate: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=signature_template&apiName=search&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=search&project=corehr&resource=signature_template&version=v2 document }
+                     */
+                    search: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_templates/search`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * signature_template_info_with_thumbnail
+                 */
+                signatureTemplateInfoWithThumbnail: {
+                    listWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
+                            const res = yield this.httpInstance
+                                .request({
+                                url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_template_info_with_thumbnails`, path),
+                                method: "GET",
+                                headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
+                                params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
+                                data,
+                                paramsSerializer: (params) => qs.stringify(params, {
+                                    arrayFormat: "repeat",
+                                }),
+                            })
+                                .catch((e) => {
+                                this.logger.error(formatErrors(e));
+                            });
+                            return res;
+                        });
+                        const Iterable = {
+                            [Symbol.asyncIterator]() {
+                                return __asyncGenerator(this, arguments, function* _a() {
+                                    let hasMore = true;
+                                    let pageToken;
+                                    while (hasMore) {
+                                        try {
+                                            const res = yield __await(sendRequest({
+                                                headers,
+                                                params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
+                                                data,
+                                            }));
+                                            const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
+                                            // @ts-ignore
+                                            has_more, 
+                                            // @ts-ignore
+                                            page_token, 
+                                            // @ts-ignore
+                                            next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
+                                            yield yield __await(rest);
+                                            hasMore = Boolean(has_more);
+                                            pageToken = page_token || next_page_token;
+                                        }
+                                        catch (e) {
+                                            yield yield __await(null);
+                                            break;
+                                        }
+                                    }
+                                });
+                            },
+                        };
+                        return Iterable;
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=corehr&resource=signature_template_info_with_thumbnail&apiName=list&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=list&project=corehr&resource=signature_template_info_with_thumbnail&version=v2 document }
+                     */
+                    list: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/corehr/v2/signature_template_info_with_thumbnails`, path),
+                            method: "GET",
                             data,
                             params,
                             headers,
@@ -41612,7 +42840,7 @@ class Client$G extends Client$H {
                 }),
             },
             /**
-             * 文件
+             * 事件
              */
             file: {
                 /**
@@ -43438,7 +44666,7 @@ class Client$G extends Client$H {
                     }),
                 },
                 /**
-                 * 文件
+                 * 事件
                  */
                 file: {
                     /**
@@ -48781,7 +50009,7 @@ class Client$x extends Client$y {
                 }),
             },
             /**
-             * 入职
+             * 投递
              */
             application: {
                 /**
@@ -49134,6 +50362,27 @@ class Client$x extends Client$y {
              * 背调 （灰度租户可见）
              */
             backgroundCheckOrder: {
+                /**
+                 * {@link https://open.feishu.cn/api-explorer?project=hire&resource=background_check_order&apiName=batch_query&version=v1 click to debug }
+                 *
+                 * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=batch_query&project=hire&resource=background_check_order&version=v1 document }
+                 */
+                batchQuery: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                    const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                    return this.httpInstance
+                        .request({
+                        url: fillApiPath(`${this.domain}/open-apis/hire/v1/background_check_orders/batch_query`, path),
+                        method: "POST",
+                        data,
+                        params,
+                        headers,
+                        paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                    })
+                        .catch((e) => {
+                        this.logger.error(formatErrors(e));
+                        throw e;
+                    });
+                }),
                 /**
                  * {@link https://open.feishu.cn/api-explorer?project=hire&resource=background_check_order&apiName=list&version=v1 click to debug }
                  *
@@ -54915,7 +56164,7 @@ class Client$x extends Client$y {
                     }),
                 },
                 /**
-                 * 入职
+                 * 投递
                  */
                 application: {
                     /**
@@ -55268,6 +56517,27 @@ class Client$x extends Client$y {
                  * 背调 （灰度租户可见）
                  */
                 backgroundCheckOrder: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=hire&resource=background_check_order&apiName=batch_query&version=v1 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=batch_query&project=hire&resource=background_check_order&version=v1 document }
+                     */
+                    batchQuery: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/hire/v1/background_check_orders/batch_query`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
                     /**
                      * {@link https://open.feishu.cn/api-explorer?project=hire&resource=background_check_order&apiName=list&version=v1 click to debug }
                      *
@@ -74940,6 +76210,217 @@ class Client$d extends Client$e {
                     }),
                 },
             },
+            v2: {
+                /**
+                 * device_apply_record
+                 */
+                deviceApplyRecord: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=security_and_compliance&resource=device_apply_record&apiName=update&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=update&project=security_and_compliance&resource=device_apply_record&version=v2 document }
+                     */
+                    update: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/security_and_compliance/v2/device_apply_records/:device_apply_record_id`, path),
+                            method: "PUT",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+                /**
+                 * device_record
+                 */
+                deviceRecord: {
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=security_and_compliance&resource=device_record&apiName=create&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=create&project=security_and_compliance&resource=device_record&version=v2 document }
+                     */
+                    create: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/security_and_compliance/v2/device_records`, path),
+                            method: "POST",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=security_and_compliance&resource=device_record&apiName=delete&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=delete&project=security_and_compliance&resource=device_record&version=v2 document }
+                     */
+                    delete: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/security_and_compliance/v2/device_records/:device_record_id`, path),
+                            method: "DELETE",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=security_and_compliance&resource=device_record&apiName=get&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=get&project=security_and_compliance&resource=device_record&version=v2 document }
+                     */
+                    get: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/security_and_compliance/v2/device_records/:device_record_id`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    listWithIterator: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        const sendRequest = (innerPayload) => __awaiter(this, void 0, void 0, function* () {
+                            const res = yield this.httpInstance
+                                .request({
+                                url: fillApiPath(`${this.domain}/open-apis/security_and_compliance/v2/device_records`, path),
+                                method: "GET",
+                                headers: pickBy__default["default"](innerPayload.headers, identity__default["default"]),
+                                params: pickBy__default["default"](innerPayload.params, identity__default["default"]),
+                                data,
+                                paramsSerializer: (params) => qs.stringify(params, {
+                                    arrayFormat: "repeat",
+                                }),
+                            })
+                                .catch((e) => {
+                                this.logger.error(formatErrors(e));
+                            });
+                            return res;
+                        });
+                        const Iterable = {
+                            [Symbol.asyncIterator]() {
+                                return __asyncGenerator(this, arguments, function* _a() {
+                                    let hasMore = true;
+                                    let pageToken;
+                                    while (hasMore) {
+                                        try {
+                                            const res = yield __await(sendRequest({
+                                                headers,
+                                                params: Object.assign(Object.assign({}, params), { page_token: pageToken }),
+                                                data,
+                                            }));
+                                            const _b = (res === null || res === void 0 ? void 0 : res.data) || {}, { 
+                                            // @ts-ignore
+                                            has_more, 
+                                            // @ts-ignore
+                                            page_token, 
+                                            // @ts-ignore
+                                            next_page_token } = _b, rest = __rest(_b, ["has_more", "page_token", "next_page_token"]);
+                                            yield yield __await(rest);
+                                            hasMore = Boolean(has_more);
+                                            pageToken = page_token || next_page_token;
+                                        }
+                                        catch (e) {
+                                            yield yield __await(null);
+                                            break;
+                                        }
+                                    }
+                                });
+                            },
+                        };
+                        return Iterable;
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=security_and_compliance&resource=device_record&apiName=list&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=list&project=security_and_compliance&resource=device_record&version=v2 document }
+                     */
+                    list: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/security_and_compliance/v2/device_records`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=security_and_compliance&resource=device_record&apiName=mine&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=mine&project=security_and_compliance&resource=device_record&version=v2 document }
+                     */
+                    mine: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/security_and_compliance/v2/device_records/mine`, path),
+                            method: "GET",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                    /**
+                     * {@link https://open.feishu.cn/api-explorer?project=security_and_compliance&resource=device_record&apiName=update&version=v2 click to debug }
+                     *
+                     * {@link https://open.feishu.cn/api-explorer?from=op_doc_tab&apiName=update&project=security_and_compliance&resource=device_record&version=v2 document }
+                     */
+                    update: (payload, options) => __awaiter(this, void 0, void 0, function* () {
+                        const { headers, params, data, path } = yield this.formatPayload(payload, options);
+                        return this.httpInstance
+                            .request({
+                            url: fillApiPath(`${this.domain}/open-apis/security_and_compliance/v2/device_records/:device_record_id`, path),
+                            method: "PUT",
+                            data,
+                            params,
+                            headers,
+                            paramsSerializer: (params) => qs.stringify(params, { arrayFormat: "repeat" }),
+                        })
+                            .catch((e) => {
+                            this.logger.error(formatErrors(e));
+                            throw e;
+                        });
+                    }),
+                },
+            },
         };
     }
 }
@@ -85703,10 +87184,12 @@ class Client extends Client$1 {
                 const helpDeskCredential = string2Base64(`${this.helpDeskId}:${this.helpDeskToken}`);
                 targetOptions.headers['X-Lark-Helpdesk-Authorization'] = `Bearer ${helpDeskCredential}`;
             }
+            const payloadData = Object.assign(Object.assign({}, ((payload === null || payload === void 0 ? void 0 : payload.data) || {})), targetOptions.data);
             return {
                 params: Object.assign(Object.assign({}, ((payload === null || payload === void 0 ? void 0 : payload.params) || {})), targetOptions.params),
                 headers: Object.assign(Object.assign({ 'User-Agent': 'oapi-node-sdk/1.0.0' }, ((payload === null || payload === void 0 ? void 0 : payload.headers) || {})), targetOptions.headers),
-                data: Object.assign(Object.assign({}, ((payload === null || payload === void 0 ? void 0 : payload.data) || {})), targetOptions.data),
+                // @ts-ignore
+                data: Object.keys(payloadData).length === 0 ? undefined : payloadData,
                 path: Object.assign(Object.assign({}, ((payload === null || payload === void 0 ? void 0 : payload.path) || {})), targetOptions.path),
             };
         });
@@ -93422,7 +94905,7 @@ FormData.prototype.submit = function (params, cb) {
         request.removeListener('error', callback);
         request.removeListener('response', onResponse);
 
-        return cb.call(this, error, responce); // eslint-disable-line no-invalid-this
+        return cb.call(this, error, responce);
       };
 
       onResponse = callback.bind(this, null);
@@ -93446,7 +94929,7 @@ FormData.prototype._error = function (err) {
 FormData.prototype.toString = function () {
   return '[object FormData]';
 };
-setToStringTag(FormData, 'FormData');
+setToStringTag(FormData.prototype, 'FormData');
 
 // Public API
 module.exports = FormData;
@@ -101585,16 +103068,18 @@ var parseValues = function parseQueryStringValues(str, options) {
         } else {
             key = options.decoder(part.slice(0, pos), defaults.decoder, charset, 'key');
 
-            val = utils.maybeMap(
-                parseArrayValue(
-                    part.slice(pos + 1),
-                    options,
-                    isArray(obj[key]) ? obj[key].length : 0
-                ),
-                function (encodedVal) {
-                    return options.decoder(encodedVal, defaults.decoder, charset, 'value');
-                }
-            );
+            if (key !== null) {
+                val = utils.maybeMap(
+                    parseArrayValue(
+                        part.slice(pos + 1),
+                        options,
+                        isArray(obj[key]) ? obj[key].length : 0
+                    ),
+                    function (encodedVal) {
+                        return options.decoder(encodedVal, defaults.decoder, charset, 'value');
+                    }
+                );
+            }
         }
 
         if (val && options.interpretNumericEntities && charset === 'iso-8859-1') {
@@ -101605,11 +103090,18 @@ var parseValues = function parseQueryStringValues(str, options) {
             val = isArray(val) ? [val] : val;
         }
 
-        var existing = has.call(obj, key);
-        if (existing && options.duplicates === 'combine') {
-            obj[key] = utils.combine(obj[key], val);
-        } else if (!existing || options.duplicates === 'last') {
-            obj[key] = val;
+        if (key !== null) {
+            var existing = has.call(obj, key);
+            if (existing && options.duplicates === 'combine') {
+                obj[key] = utils.combine(
+                    obj[key],
+                    val,
+                    options.arrayLimit,
+                    options.plainObjects
+                );
+            } else if (!existing || options.duplicates === 'last') {
+                obj[key] = val;
+            }
         }
     }
 
@@ -101630,9 +103122,19 @@ var parseObject = function (chain, val, options, valuesParsed) {
         var root = chain[i];
 
         if (root === '[]' && options.parseArrays) {
-            obj = options.allowEmptyArrays && (leaf === '' || (options.strictNullHandling && leaf === null))
-                ? []
-                : utils.combine([], leaf);
+            if (utils.isOverflow(leaf)) {
+                // leaf is already an overflow object, preserve it
+                obj = leaf;
+            } else {
+                obj = options.allowEmptyArrays && (leaf === '' || (options.strictNullHandling && leaf === null))
+                    ? []
+                    : utils.combine(
+                        [],
+                        leaf,
+                        options.arrayLimit,
+                        options.plainObjects
+                    );
+            }
         } else {
             obj = options.plainObjects ? { __proto__: null } : {};
             var cleanRoot = root.charAt(0) === '[' && root.charAt(root.length - 1) === ']' ? root.slice(1, -1) : root;
@@ -101660,29 +103162,28 @@ var parseObject = function (chain, val, options, valuesParsed) {
     return leaf;
 };
 
-var parseKeys = function parseQueryStringKeys(givenKey, val, options, valuesParsed) {
-    if (!givenKey) {
-        return;
-    }
-
-    // Transform dot notation to bracket notation
+var splitKeyIntoSegments = function splitKeyIntoSegments(givenKey, options) {
     var key = options.allowDots ? givenKey.replace(/\.([^.[]+)/g, '[$1]') : givenKey;
 
-    // The regex chunks
+    if (options.depth <= 0) {
+        if (!options.plainObjects && has.call(Object.prototype, key)) {
+            if (!options.allowPrototypes) {
+                return;
+            }
+        }
+
+        return [key];
+    }
 
     var brackets = /(\[[^[\]]*])/;
     var child = /(\[[^[\]]*])/g;
 
-    // Get the parent
-
-    var segment = options.depth > 0 && brackets.exec(key);
+    var segment = brackets.exec(key);
     var parent = segment ? key.slice(0, segment.index) : key;
 
-    // Stash the parent if it exists
-
     var keys = [];
+
     if (parent) {
-        // If we aren't using plain objects, optionally prefix keys that would overwrite object prototype properties
         if (!options.plainObjects && has.call(Object.prototype, parent)) {
             if (!options.allowPrototypes) {
                 return;
@@ -101692,26 +103193,40 @@ var parseKeys = function parseQueryStringKeys(givenKey, val, options, valuesPars
         keys.push(parent);
     }
 
-    // Loop through children appending to the array until we hit depth
-
     var i = 0;
-    while (options.depth > 0 && (segment = child.exec(key)) !== null && i < options.depth) {
+    while ((segment = child.exec(key)) !== null && i < options.depth) {
         i += 1;
-        if (!options.plainObjects && has.call(Object.prototype, segment[1].slice(1, -1))) {
+
+        var segmentContent = segment[1].slice(1, -1);
+        if (!options.plainObjects && has.call(Object.prototype, segmentContent)) {
             if (!options.allowPrototypes) {
                 return;
             }
         }
+
         keys.push(segment[1]);
     }
-
-    // If there's a remainder, check strictDepth option for throw, else just add whatever is left
 
     if (segment) {
         if (options.strictDepth === true) {
             throw new RangeError('Input depth exceeded depth option of ' + options.depth + ' and strictDepth is true');
         }
+
         keys.push('[' + key.slice(segment.index) + ']');
+    }
+
+    return keys;
+};
+
+var parseKeys = function parseQueryStringKeys(givenKey, val, options, valuesParsed) {
+    if (!givenKey) {
+        return;
+    }
+
+    var keys = splitKeyIntoSegments(givenKey, options);
+
+    if (!keys) {
+        return;
     }
 
     return parseObject(keys, val, options, valuesParsed);
@@ -102176,9 +103691,31 @@ module.exports = function (object, opts) {
 
 
 var formats = __nccwpck_require__(6032);
+var getSideChannel = __nccwpck_require__(7134);
 
 var has = Object.prototype.hasOwnProperty;
 var isArray = Array.isArray;
+
+// Track objects created from arrayLimit overflow using side-channel
+// Stores the current max numeric index for O(1) lookup
+var overflowChannel = getSideChannel();
+
+var markOverflow = function markOverflow(obj, maxIndex) {
+    overflowChannel.set(obj, maxIndex);
+    return obj;
+};
+
+var isOverflow = function isOverflow(obj) {
+    return overflowChannel.has(obj);
+};
+
+var getMaxIndex = function getMaxIndex(obj) {
+    return overflowChannel.get(obj);
+};
+
+var setMaxIndex = function setMaxIndex(obj, maxIndex) {
+    overflowChannel.set(obj, maxIndex);
+};
 
 var hexTable = (function () {
     var array = [];
@@ -102229,7 +103766,12 @@ var merge = function merge(target, source, options) {
         if (isArray(target)) {
             target.push(source);
         } else if (target && typeof target === 'object') {
-            if (
+            if (isOverflow(target)) {
+                // Add at next numeric index for overflow objects
+                var newIndex = getMaxIndex(target) + 1;
+                target[newIndex] = source;
+                setMaxIndex(target, newIndex);
+            } else if (
                 (options && (options.plainObjects || options.allowPrototypes))
                 || !has.call(Object.prototype, source)
             ) {
@@ -102243,6 +103785,18 @@ var merge = function merge(target, source, options) {
     }
 
     if (!target || typeof target !== 'object') {
+        if (isOverflow(source)) {
+            // Create new object with target at 0, source values shifted by 1
+            var sourceKeys = Object.keys(source);
+            var result = options && options.plainObjects
+                ? { __proto__: null, 0: target }
+                : { 0: target };
+            for (var m = 0; m < sourceKeys.length; m++) {
+                var oldKey = parseInt(sourceKeys[m], 10);
+                result[oldKey + 1] = source[sourceKeys[m]];
+            }
+            return markOverflow(result, getMaxIndex(source) + 1);
+        }
         return [target].concat(source);
     }
 
@@ -102414,8 +103968,20 @@ var isBuffer = function isBuffer(obj) {
     return !!(obj.constructor && obj.constructor.isBuffer && obj.constructor.isBuffer(obj));
 };
 
-var combine = function combine(a, b) {
-    return [].concat(a, b);
+var combine = function combine(a, b, arrayLimit, plainObjects) {
+    // If 'a' is already an overflow object, add to it
+    if (isOverflow(a)) {
+        var newIndex = getMaxIndex(a) + 1;
+        a[newIndex] = b;
+        setMaxIndex(a, newIndex);
+        return a;
+    }
+
+    var result = [].concat(a, b);
+    if (result.length > arrayLimit) {
+        return markOverflow(arrayToObject(result, { plainObjects: plainObjects }), result.length - 1);
+    }
+    return result;
 };
 
 var maybeMap = function maybeMap(val, fn) {
@@ -102437,6 +104003,7 @@ module.exports = {
     decode: decode,
     encode: encode,
     isBuffer: isBuffer,
+    isOverflow: isOverflow,
     isRegExp: isRegExp,
     maybeMap: maybeMap,
     merge: merge
@@ -132027,52 +133594,170 @@ module.exports = /*#__PURE__*/JSON.parse('{"application/1d-interleaved-parityfec
 /******/ 
 /************************************************************************/
 var __webpack_exports__ = {};
-/* harmony import */ var node_stream__WEBPACK_IMPORTED_MODULE_0__ = __nccwpck_require__(7075);
-/* harmony import */ var _actions_core__WEBPACK_IMPORTED_MODULE_1__ = __nccwpck_require__(7484);
-/* harmony import */ var _larksuiteoapi_node_sdk__WEBPACK_IMPORTED_MODULE_2__ = __nccwpck_require__(8465);
+
+// EXTERNAL MODULE: external "node:stream"
+var external_node_stream_ = __nccwpck_require__(7075);
+;// CONCATENATED MODULE: external "node:fs"
+const external_node_fs_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:fs");
+;// CONCATENATED MODULE: external "node:path"
+const external_node_path_namespaceObject = __WEBPACK_EXTERNAL_createRequire(import.meta.url)("node:path");
+// EXTERNAL MODULE: ./node_modules/@actions/core/lib/core.js
+var core = __nccwpck_require__(7484);
+// EXTERNAL MODULE: ./node_modules/@larksuiteoapi/node-sdk/lib/index.js
+var lib = __nccwpck_require__(8465);
+;// CONCATENATED MODULE: ./src/index.js
 
 
 
+
+
+
+/**
+ * Detect input type: base64 or file path
+ */
+function detectInputType(input) {
+  // Strategy 1: Check for data URI prefix
+  if (input.startsWith('data:image/')) {
+    return 'base64'
+  }
+
+  // Strategy 2: Check for file path patterns
+  // Windows: C:\, D:\, \\
+  // Unix/Linux: /, ./, ../
+  const pathPatterns = [
+    /^[a-zA-Z]:[\\\/]/, // Windows absolute path: C:\, D:/
+    /^[\\\/]/, // Unix absolute path: /
+    /^\.[\\\/]/, // Relative path: ./
+    /^\.\.[\\\/]/, // Parent directory: ../
+  ]
+
+  if (pathPatterns.some(pattern => pattern.test(input))) {
+    return 'filepath'
+  }
+
+  // Strategy 3: Check if it's pure base64
+  // Base64 only contains A-Z, a-z, 0-9, +, /, = (padding)
+  const base64Regex = /^[A-Za-z0-9+/]+=*$/
+  if (base64Regex.test(input.trim())) {
+    return 'base64'
+  }
+
+  // Strategy 4: Default to filepath (e.g., simple filename like "image.png")
+  return 'filepath'
+}
+
+/**
+ * Process file path and create readable stream
+ */
+async function processFilePath(filePath) {
+  // Resolve to absolute path
+  const absolutePath = (0,external_node_path_namespaceObject.resolve)(filePath)
+
+  // Check file exists
+  if (!(0,external_node_fs_namespaceObject.existsSync)(absolutePath)) {
+    throw new Error(`File not found: ${filePath}`)
+  }
+
+  // Check it's a file (not a directory)
+  const stats = (0,external_node_fs_namespaceObject.statSync)(absolutePath)
+  if (!stats.isFile()) {
+    throw new Error(`Path is not a file: ${filePath}`)
+  }
+
+  // Check file size (Lark/Feishu limit: 10MB)
+  const maxSize = 10 * 1024 * 1024 // 10MB
+  if (stats.size > maxSize) {
+    throw new Error(
+      `File size exceeds 10MB limit: ${(stats.size / 1024 / 1024).toFixed(2)}MB`
+    )
+  }
+
+  // Create read stream
+  const stream = (0,external_node_fs_namespaceObject.createReadStream)(absolutePath)
+
+  // Preserve original filename
+  stream.path = (0,external_node_path_namespaceObject.basename)(absolutePath)
+
+  return stream
+}
+
+/**
+ * Process base64 string and create readable stream
+ */
+function processBase64(base64String) {
+  // Remove data URI prefix if present
+  const base64Data = base64String.replace(/^data:image\/\w+;base64,/, '')
+
+  // Extract image type from data URI (or default to png)
+  const mimeMatch = base64String.match(/^data:image\/(\w+);base64,/)
+  const imageType = mimeMatch ? mimeMatch[1] : 'png'
+
+  // Convert to buffer
+  const buffer = Buffer.from(base64Data, 'base64')
+
+  // Check size limit
+  const maxSize = 10 * 1024 * 1024 // 10MB
+  if (buffer.length > maxSize) {
+    throw new Error(
+      `Image size exceeds 10MB limit: ${(buffer.length / 1024 / 1024).toFixed(2)}MB`
+    )
+  }
+
+  // Convert to stream
+  const stream = external_node_stream_.Readable.from(buffer)
+  stream.path = `image.${imageType}`
+
+  return stream
+}
 
 async function main() {
   try {
-    const appId = _actions_core__WEBPACK_IMPORTED_MODULE_1__.getInput('app-id')
-    const appSecret = _actions_core__WEBPACK_IMPORTED_MODULE_1__.getInput('app-secret')
-    const image = _actions_core__WEBPACK_IMPORTED_MODULE_1__.getInput('image')
-    const platform = _actions_core__WEBPACK_IMPORTED_MODULE_1__.getInput('platform')
+    const appId = core.getInput('app-id')
+    const appSecret = core.getInput('app-secret')
+    const image = core.getInput('image')
+    const platform = core.getInput('platform')
 
-    _actions_core__WEBPACK_IMPORTED_MODULE_1__.info('Starting image upload...')
+    core.info('Starting image upload...')
 
     const result = await upload(platform, appId, appSecret, image)
 
     if (result.image_key) {
-      _actions_core__WEBPACK_IMPORTED_MODULE_1__.info(`Image uploaded successfully, image_key: ${result.image_key}`)
-      _actions_core__WEBPACK_IMPORTED_MODULE_1__.setOutput('image_key', result.image_key)
+      core.info(`Image uploaded successfully, image_key: ${result.image_key}`)
+      core.setOutput('image_key', result.image_key)
       return
     }
-    _actions_core__WEBPACK_IMPORTED_MODULE_1__.setFailed(`Image upload failed: ${result.message}`)
+    core.setFailed(`Image upload failed: ${result.message}`)
   } catch (error) {
-    _actions_core__WEBPACK_IMPORTED_MODULE_1__.setFailed(error.message)
+    core.setFailed(error.message)
   }
 }
 
 async function upload(platform, appId, appSecret, image) {
-  const client = new _larksuiteoapi_node_sdk__WEBPACK_IMPORTED_MODULE_2__/* .Client */ .Kj({
+  const client = new lib/* Client */.Kj({
     appId: appId,
     appSecret: appSecret,
     disableTokenCache: false,
-    domain: platform === 'feishu' ? _larksuiteoapi_node_sdk__WEBPACK_IMPORTED_MODULE_2__/* .Domain */ .$n.Feishu : _larksuiteoapi_node_sdk__WEBPACK_IMPORTED_MODULE_2__/* .Domain */ .$n.Lark,
+    domain: platform === 'feishu' ? lib/* Domain */.$n.Feishu : lib/* Domain */.$n.Lark,
   })
 
-  // Convert base64 string to Buffer
-  // Remove data:image prefix if present
-  const base64Data = image.replace(/^data:image\/\w+;base64,/, '')
-  const buffer = Buffer.from(base64Data, 'base64')
+  // Detect input type and process accordingly
+  const inputType = detectInputType(image)
+  core.info(`Detected input type: ${inputType}`)
 
-  // Convert Buffer to Readable Stream (form-data requires a stream)
-  const file = node_stream__WEBPACK_IMPORTED_MODULE_0__.Readable.from(buffer)
-  // Add file metadata that form-data expects
-  file.path = 'image.png'
+  let file
+  try {
+    if (inputType === 'filepath') {
+      core.info(`Processing file path: ${image}`)
+      file = await processFilePath(image)
+      core.info(`File ready: ${file.path}`)
+    } else {
+      core.info('Processing base64 image')
+      file = processBase64(image)
+      core.info(`Base64 image processed: ${file.path}`)
+    }
+  } catch (error) {
+    throw new Error(`Failed to process image: ${error.message}`)
+  }
 
   try {
     const res = await client.im.v1.image.create({
@@ -132082,7 +133767,7 @@ async function upload(platform, appId, appSecret, image) {
       },
     })
 
-    _actions_core__WEBPACK_IMPORTED_MODULE_1__.info(`Response: ${JSON.stringify(res, null, 2)}`)
+    core.info(`Response: ${JSON.stringify(res, null, 2)}`)
 
     // SDK returns the data object directly on success
     if (res.image_key) {
@@ -132096,7 +133781,7 @@ async function upload(platform, appId, appSecret, image) {
       message: `upload failed, code:${res.code}, message: ${res.msg || res.message}, full response: ${JSON.stringify(res)}`,
     }
   } catch (e) {
-    _actions_core__WEBPACK_IMPORTED_MODULE_1__.error(`Exception: ${JSON.stringify(e, Object.getOwnPropertyNames(e))}`)
+    core.error(`Exception: ${JSON.stringify(e, Object.getOwnPropertyNames(e))}`)
     return {
       message: `upload error, message: ${e.message || e}`,
     }
@@ -132104,6 +133789,6 @@ async function upload(platform, appId, appSecret, image) {
 }
 
 main().catch(error => {
-  _actions_core__WEBPACK_IMPORTED_MODULE_1__.setFailed(`Unhandled error: ${error.message}`)
+  core.setFailed(`Unhandled error: ${error.message}`)
 })
 

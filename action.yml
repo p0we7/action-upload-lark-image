@@ -14,7 +14,7 @@ inputs:
     description: 'Lark/Feishu App Secret'
     required: true
   image:
-    description: 'Base64 encoded image string'
+    description: 'Base64 encoded image string OR local file path (e.g., ./image.png, /path/to/image.jpg)'
     required: true
 
 outputs:
